@@ -1,1 +1,1 @@
-﻿streamlit\npandas\nplotly\n
+﻿streamlit\npandas\nplotly\nnumpy\n
